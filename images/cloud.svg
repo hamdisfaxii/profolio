@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Infrastructure cloud et conteneurs</title>
+  <rect width="640" height="360" fill="#e8f1ff"/>
+  <path d="M208 210a51 51 0 0 1 8-101 72 72 0 0 1 136-22 44 44 0 0 1-7 88H208Z" fill="#3659d9"/>
+  <path d="M248 150h93" stroke="#b7c6ff" stroke-linecap="round" stroke-width="9"/>
+  <rect x="133" y="235" width="110" height="71" rx="12" fill="#17233b"/>
+  <rect x="265" y="235" width="110" height="71" rx="12" fill="#17233b"/>
+  <rect x="397" y="235" width="110" height="71" rx="12" fill="#17233b"/>
+  <path d="M153 254h70m-70 15h70m-70 15h44M285 254h70m-70 15h70m-70 15h44M417 254h70m-70 15h70m-70 15h44" stroke="#91a9ff" stroke-linecap="round" stroke-width="6"/>
+  <path d="M188 216v19m132-19v19m132-19v19" stroke="#6d89f5" stroke-dasharray="5 7" stroke-linecap="round" stroke-width="5"/>
+</svg>

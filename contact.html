@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Hamdi Sfaxi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <!-- Menu commun (CSS personnel) -->
+    <nav class="barre" aria-label="Menu principal">
+      <a class="logo" href="index.html">HS</a>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Me contacter</h1>
+    <section>
+      <h2>Formulaire de contact</h2>
+      <p>Démonstration : ce site statique n'envoie pas réellement le message.</p>
+      <form class="formulaire" action="contact.html" method="get">
+        <label for="nom">Nom complet</label>
+        <input type="text" id="nom" name="nom" required minlength="3">
+        <label for="email">Adresse e-mail</label>
+        <input type="email" id="email" name="email" required>
+        <label for="tel">Téléphone (8 chiffres)</label>
+        <input type="tel" id="tel" name="tel" required pattern="[0-9]{8}">
+        <label for="date">Date souhaitée pour un échange</label>
+        <input type="date" id="date" name="date" required>
+        <label for="sujet">Sujet</label>
+        <select id="sujet" name="sujet" required>
+          <option value="">Choisir un sujet</option>
+          <option>Stage ou emploi</option>
+          <option>Collaboration sur un projet</option>
+          <option>Autre</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" minlength="10" required></textarea>
+        <button class="bouton" type="submit">Envoyer le message</button>
+      </form>
+    </section>
+  </main>
+  <!-- Pied de page commun -->
+  <footer class="pied">
+    <p>Hamdi Sfaxi, Tunisie. <a href="https://github.com/hamdisfaxii">GitHub : hamdisfaxii</a></p>
+  </footer>
+</body>
+</html>

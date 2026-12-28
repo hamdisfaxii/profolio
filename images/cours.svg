@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Recommandations de cours personnalisées</title>
+  <rect width="640" height="360" fill="#e8f5f2"/>
+  <circle cx="320" cy="174" r="114" fill="#fff"/>
+  <circle cx="320" cy="174" r="77" fill="#d5efe7"/>
+  <path d="M279 145h82v63h-82z" fill="#3659d9" rx="8"/>
+  <path d="M291 160h57M291 174h57M291 188h38" stroke="#fff" stroke-linecap="round" stroke-width="6"/>
+  <circle cx="207" cy="85" r="20" fill="#69b993"/>
+  <circle cx="432" cy="94" r="16" fill="#f2bc62"/>
+  <circle cx="433" cy="253" r="22" fill="#6d89f5"/>
+  <circle cx="199" cy="248" r="15" fill="#f28f83"/>
+  <path d="m223 99 43 35m119-29-38 27m61 99-39-29m-148 16 42-31" fill="none" stroke="#9aaddb" stroke-dasharray="7 9" stroke-linecap="round" stroke-width="5"/>
+  <path d="m204 75 4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1zM431 85l3 6 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1zM434 241l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z" fill="#fff"/>
+</svg>

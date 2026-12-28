@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Gestion des congés et workflow RH</title>
+  <rect width="640" height="360" fill="#e9efff"/>
+  <rect x="82" y="45" width="476" height="270" rx="22" fill="#fff"/>
+  <rect x="82" y="45" width="476" height="54" rx="22" fill="#17233b"/>
+  <circle cx="112" cy="72" r="7" fill="#91a9ff"/>
+  <circle cx="136" cy="72" r="7" fill="#91a9ff"/>
+  <rect x="119" y="129" width="132" height="146" rx="14" fill="#dce6ff"/>
+  <rect x="139" y="151" width="92" height="10" rx="5" fill="#3659d9"/>
+  <path d="M139 184h58M139 207h72M139 230h48" stroke="#8da2d3" stroke-linecap="round" stroke-width="8"/>
+  <rect x="285" y="130" width="226" height="58" rx="12" fill="#f3f6fd"/>
+  <circle cx="313" cy="159" r="13" fill="#69b993"/>
+  <path d="m307 159 5 5 9-11" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M341 151h132M341 168h91" stroke="#526079" stroke-linecap="round" stroke-width="7"/>
+  <rect x="285" y="205" width="226" height="58" rx="12" fill="#f3f6fd"/>
+  <circle cx="313" cy="234" r="13" fill="#6d89f5"/>
+  <path d="M341 226h108M341 243h143" stroke="#526079" stroke-linecap="round" stroke-width="7"/>
+</svg>

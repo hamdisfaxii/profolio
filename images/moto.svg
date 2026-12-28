@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Boutique de pièces et accessoires moto</title>
+  <rect width="640" height="360" fill="#fff1e8"/>
+  <path d="M142 237h351" stroke="#f4c6a9" stroke-linecap="round" stroke-width="8"/>
+  <circle cx="215" cy="226" r="51" fill="#17233b"/>
+  <circle cx="215" cy="226" r="25" fill="#fff1e8"/>
+  <circle cx="430" cy="226" r="51" fill="#17233b"/>
+  <circle cx="430" cy="226" r="25" fill="#fff1e8"/>
+  <path d="m216 222 62-59h72l43 63-95 1-43-48m52-16-29 60m72-60h37l43 60" fill="none" stroke="#e76d42" stroke-linecap="round" stroke-linejoin="round" stroke-width="13"/>
+  <path d="M315 162h61l18 25h-79z" fill="#3659d9"/>
+  <path d="M277 151h27l21 11h-59z" fill="#17233b"/>
+  <circle cx="342" cy="94" r="26" fill="#ffd27b"/>
+  <path d="M342 77v34m-17-17h34" stroke="#fff" stroke-linecap="round" stroke-width="6"/>
+</svg>
